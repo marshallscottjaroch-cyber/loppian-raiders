@@ -280,5 +280,59 @@
         ]
       ]
     }
+  },
+  {
+    "mission": 6,
+    "briefing": [
+      "The trains outran every warband that raced the line. The cargo slipped beyond reach and ran on towards the hidden temple beneath the waves, where the crown was said to sleep. No one retrieved the shards. Not the Covenant of the Silent Axiom, who had only just begun to feed the third crystal to their logos engine. Not the Dark Prime Brothers Raptors, who had taken theirs from the dark of Ontranis. Not Chudgore's Cult of Excessive Violence, who had torn theirs from Xolkan. Commander Vectrix of the 3rd Aegis Strike Force, who had stood with the Covenant when that third crystal was claimed among the beacons, ran the line again at their side, and with them met Tlundi the Small of Tlundi's Lounge — and still the cargo got away. Across the isles, Captain Tiberius of the Raptors and Tiverian Solbard, the Gilded Blade, of Tiverian's Crusaders raced a second train, and it too outran them. By the time the last pursuit broke off, all three crystals were in the Starseer's hands.",
+      "Tehaxi, a renegade Starseer who has been gathering the Voidcrown crystals for his own ends, collected them at the temple under the black water and assembled the Voidcrown. He tried to turn it on the Voidsun, to bend the second sun to his will, and he could not handle its power. The relic slipped his will. The power tore through his working as readily as it tore at the world. The Voidsun answered him with more than he could hold, and he lost control.",
+      "The bale eye of the Voidsun opened over Tlatec, and then over the rest of the Loppian System. Psionic storms poured down in a torrent no beacon was built to cage. Those who do not find shelter die in agony, unmade by a stare of unfathomable mental energy. The black water heaves against the isles. Causeways split. The old Frog-Mage freight line lies in pieces, and the beacons that once drank the tempests cannot hold this one. Tlatec is being torn apart, and it will not last long enough for anyone to try the crown a second time.",
+      "There is no convoy left to rob, and no shard left to hold. The reasons that brought each warband to Tlatec — profit, vengeance, forbidden knowledge, or the need to deny the crown — no longer matter beside a way off-world. This is the last fight on Tlatec. Every warband still on the world has one task now: get off the planet. That includes the Hamm-Saan Fleet under Farseer Calrad Faentar, who claimed the northern comms spire on Okamec when this hunt began. The last six working landing pads and shuttles still stand on the isles, the only sure ways off a world that is coming down around them. They will not sit empty, and they will not stay intact. Whoever holds them as the storms close has a way out. Everyone else is left to the eye.",
+      "Take the pads and hold them. Break whoever stands between you and a lift off-world. Shelter is the only protection against the eye, and even the ground you hide in may turn on you. When the stare falls, anyone caught in the open is hit, and anyone who breaks must run for cover. The storms will not wait, and there will be no later chance to finish this. Get your people to a shuttle, or be left on a world that is coming apart.",
+      "The bale eye is open, and it does not blink."
+    ],
+    "files": {
+      "briefing": "files/briefings/mission-6-briefing.pdf",
+      "rules": "files/rules/mission-6-rules.pdf",
+      "packet": "files/packets/loppian-raiders-mission-6-packet.pdf"
+    },
+    "title": "The Last Flight: Escape from Tlatec",
+    "voidsunMission": 17,
+    "voidsunName": "The Bale Eye Opens",
+    "rules": {
+      "background": "When Tehaxi unleashed the power of the Voidsun, its bale eye was cast down upon not only Tlatec but all of the Loppian System. Those who did not seek shelter died in agony as psionic storms flooded the system in a torrent of unfathomable mental energy.",
+      "setup": [
+        "Battlefield: 6'×4' area with 20+ pieces of terrain, of which at least half must be large area terrain, and at least half of the area terrain must also be dangerous terrain.",
+        "Armies: two armies of equal point cost.",
+        "Deployment: roll-off; the winner picks zone A or B, with their opponent taking the opposite. Players alternate placing one unit each within their deployment zone, starting with the roll-off winner.",
+        "First turn: the players must roll-off to see who gets the first turn."
+      ],
+      "objectives": [
+        "Before deployment, players must set up a total of 6 objective markers. Roll-off to see who goes first, then alternate placing one marker each outside the deployment zones, not within a piece of area terrain, and at least 9\" from other objectives.",
+        "At the end of each round, a unit within 3\" of a marker while no enemies are seizes it. Markers do not stay under control after leaving; if both sides contest a marker it becomes neutral."
+      ],
+      "scoring": [
+        "End of each round: 1 VP for each objective marker they control.",
+        "End of game: 3 VPs for each marker they control.",
+        "End of game: +1 VP if they have at least one of their non-shaken units in the enemy deployment zone.",
+        "End of game: +1 VP if they destroyed both the most expensive and the least expensive enemy unit.",
+        "The game ends after 5 rounds. Most VP wins."
+      ],
+      "special": [
+        [
+          "Cursed World",
+          "At the beginning of each round, roll one die and apply the effect until the end of the round: 1 Frail Constitution (units get -1 to all defense rolls); 2 Blurred Sight (units may not shoot at enemies over 6\" away); 3 Weak Will (units always fail all morale tests); 4–6 All Clear (no effect)."
+        ],
+        [
+          "Stare of Pure Malice",
+          "At the end of rounds 2 and 4, all units that are not inside area terrain take D6 hits with AP(2)."
+        ],
+        [
+          "Run for Cover",
+          "If a unit is Shaken from the Stare of Pure Malice rule, it must immediately move by up to 6\" towards the nearest piece of area terrain."
+        ]
+      ]
+    },
+    "gameNote": "This is the final mission of the campaign. Players arrange their own game date."
   }
 ]

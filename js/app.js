@@ -63,6 +63,7 @@
       <span class="tag hot">Current mission · ${esc(c.month || '')}</span><span class="tag">JAX OPR Mission ${m.mission}</span><span class="tag">Voidsun Mission ${m.voidsunMission}</span>
       <h1>${m.voidsunName ? esc(m.voidsunName) + ' — ' : ''}${esc(m.title)}</h1>
       <p class="deadline">Report results by <strong>${dl}</strong> (end of day, Eastern) ${count}</p>
+      ${m.gameNote ? `<p class="note">${esc(m.gameNote)}</p>` : ''}
       <div class="btns">${m.files.packet ? `<a class="primary" href="${esc(m.files.packet)}" download>Download rules + briefing (1 PDF)</a>` : ''}${m.files.briefing ? `<a href="${esc(m.files.briefing)}">Briefing PDF</a>` : ''}${m.files.rules ? `<a href="${esc(m.files.rules)}">Rules PDF</a>` : ''}<a href="missions.html#mission-${m.mission}">Mission page</a></div>
       <details open><summary>Mission briefing</summary><div class="story">${m.briefing.map(p => `<p>${esc(p)}</p>`).join('')}</div></details>
       <details open><summary>Rules, forces & VP scoring</summary><div>${rules}</div></details>
